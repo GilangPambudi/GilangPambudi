@@ -1,60 +1,51 @@
-<h2 align="left">Hey! <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="waving hand" style="vertical-align: middle;" width="30" height="30"> My name is Gilang Pambudi Wibawanto</h2>
+# Hi, I'm Gilang 👋
 
-<h3 align="left">About Me</h3>
-
-<p align="left">
-Web Developer with experience building web apps and enterprise systems. I work across the full cycle, from UI to deployment, with a focus on Next.js, React, and Tailwind CSS, backed by Laravel and PHP when the backend needs attention.
-My work ranges from phone model lookup tools to Instagram analytics apps, all deployed with a mobile-first mindset. Currently working as a Software Developer at PT Green Energi Utama while open to freelance projects.
-</p>
-
----
-
-<h3 align="left">Tech Stack</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,php,laravel,mysql,wordpress,docker&perline=10)](https://skillicons.dev)
-
-<h3 align="left">Tools</h3>
-
-[![My Skills](https://skillicons.dev/icons?i=vscode,figma,git,github,vercel,postman,linux,npm&perline=10)](https://skillicons.dev)
-
----
-
-<h3 align="left">Featured Projects</h3>
-
-| Project | Description | Stack | Live |
-|--------|-------------|-------|------|
-| [IMUD](https://github.com/GilangPambudi/imud) | Instagram mutual detector: Find who doesn't follow back | Next.js, TypeScript, Tailwind | [imud.pambudi.dev](https://imud.pambudi.dev) |
-| [SERAPHIM](https://github.com/GilangPambudi/seraphim) | Search phone brands & models with fast caching | Next.js, React, Tailwind | [seraphim.pambudi.dev](https://seraphim.pambudi.dev) |
-| [PAMS](https://pams.pambudi.dev) | Property & occupant management system | Laravel, React | [pams.pambudi.dev](https://pams.pambudi.dev) |
-
----
-
-<h3 align="left">Stats</h3>
-
-<div align="center">
-  <a href="https://git.io/streak-stats">
-    <img height="200" align="center" src="https://streak-stats.demolab.com?user=GilangPambudi&theme=dark-smoky&hide_border=true&fire=ff5a00&currStreakNum=ff9a00" alt="GitHub Streak" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="200" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=GilangPambudi&layout=compact&bg_color=0B0C10&title_color=66FCF1&text_color=E6EDF3&hide_border=true&langs_count=8&card_width=320" alt="Top Languages" />
-  </a>
-</div>
-
-<br clear="both">
-
-<div align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=GilangPambudi&bg_color=0B0C10&color=66FCF1&line=E6EDF3&point=999999&area=true&area_color=2b2b2b&hide_border=true" alt="Activity Graph"/>
-  </a>
-</div>
-
----
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=GilangPambudi.GilangPambudi" />
-</div>
+Software engineer from Malang, Indonesia. I build ERP, logistics and event systems that run in production, and Android apps and small web tools on the side.
 
 <p align="center">
-  Thanks for stopping by.
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f64f/512.gif" alt="🙏" width="32" height="32">
+  <a href="https://pambudi.dev"><img src="https://img.shields.io/badge/pambudi.dev-0F006C?style=for-the-badge&amp;logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADbElEQVR42rWXz6uWRRTHv%2Bd933tRUxJFJcpUCkrlogu5GxdWGFFwEbeaLkRyI3eTQf4D%2FQG5cCGICxcluhCUEkoyFxUElS3U0o3mRgVF5PrjfZ7n4%2BbMZRxmnvvcax4Y5nmemeecM%2Bd8Z75nTAUBepIwM%2Fx9TNIOSa9J2iRpraSeT38k6aqkv7w%2FZWb%2FRLr6ZlarqwD96Hk7cB6YorvcB34AdgGDVGcn48A48EuiuPJWZ4zW0Xgsl4D3XKcB1sX4F8DTxGgziwg0GWe%2BDKnNOhGF6mCipGSgBobe6hYH60jPNx6F%2FnNORMYnfeKwoLBucYpCCoLDIaKH4mhbQCjwvqTzkipJfUlpmGr%2FHlB%2FWdLfPm%2B9pLckLQ5ryvwvSUNJI5J2mdlxYBByMupgobCC8O06sA9YmUnhCmAH8H206iYTwRq4AyydTgOws4PxY8CSFDfeLPm%2BN0rlMEpNBTz2sQNh8ijwewF04f3rxKhlIhDAFfC0Z4adcgd4dSDpDUljnrNeJuc%2Fm9mkgwYzq3Jb2E%2FM2h0ZmNlRYJWkzQl%2BAj4qSQsFfN6y%2Bgr4KCgtrLjURjoceibgQgSQNPS%2FRbzwUmQgaUnOOe%2FPeN%2BT1ASvzQzgdUkbWrZcZwee5FLq%2FZ%2BZsb7n72NJR%2F6PCLwbrTKVtjw%2BdXBVrmfODjyU9EohlLT8ax4NIoTPyYGbklYUHGjLbeOrr2aw0W%2FRM9WTNL8FhOMtiuf7AuZ5X2pWcF6Srg8k3W0B4ZZMKsLPFyVN%2BnsOPz0nn0lJ7xTm3RPwWeYcIKp8JmLKno0A84AbGWKqpvkAWBXVe03CXIEBFzlrxrViLyKjuI0AC3zO4QzJBRtTwJvhSP1uBjI6kZBRL8OAJTLK6Wzc5jQdT3Sg45OFOiDHjPujKDYFfRNpIXo24vCSE7eBr4AxYGFidCWwDTjXwfhPIWIWLiCS3pZ0SdJo4WSskwPnlqTbkh5IWi5pdbSlc4hv3M5jSRvN7No0yUVR%2BCSpenPF5bClyKg7FKWfZi8qkRP7o8kzGauj7dq0VMph7GDrlo4Q%2FKHnO17Vi1xMngC7O13RIifW%2BEUiF%2BI6SVGTjMXyIzA%2Bp%2FuhP28FvgX%2Bm%2BXl9DSwPaezE9sFhJpZqISWOTesk%2FSBX0LW%2Bq654rR%2BUdKvkv4ws39zelJ5BmY7az6igFTsAAAAAElFTkSuQmCC" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gilangpambudi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+  <a href="mailto:gilang@pambudi.dev"><img src="https://img.shields.io/badge/Email-2D333B?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjIuNSIgeT0iNSIgd2lkdGg9IjE5IiBoZWlnaHQ9IjE0IiByeD0iMiIvPjxwYXRoIGQ9Ik0zIDYuNWw5IDYuNSA5LTYuNSIvPjwvc3ZnPg%3D%3D" alt="Email"></a>
 </p>
+
+---
+
+### Currently
+
+| Company | Role | Responsible for | Stack |
+| --- | --- | --- | --- |
+| PT Green Energi Utama | Software Developer Staff | Transportation Management System and its REST API | Next.js, TypeScript, Go, MySQL |
+| [ecofest.id](https://ecofest.id) | Programmer (Part-time) | Organizer features of the event platform | Laravel, React, Inertia.js, MySQL |
+
+---
+
+### Featured Projects
+
+| Project | Description | Stack | Live |
+| --- | --- | --- | --- |
+| [Protol](https://github.com/GilangPambudi/protol) | Turns an Android phone into an HTTP proxy for a Tailscale tailnet, using tsnet so it needs no VPN permission | Go, Kotlin, Jetpack Compose | [APK](https://github.com/GilangPambudi/protol/releases) |
+| [Klip-Klop](https://github.com/GilangPambudi/klip-klop) | Trims YouTube, TikTok and Instagram videos into a clip or an audio file with yt-dlp and ffmpeg | Next.js, TypeScript, Drizzle ORM, MariaDB | [klip.pambudi.dev](https://klip.pambudi.dev) |
+| [Sheesh](https://github.com/GilangPambudi/sheesh) | Prayer-time widgets and reminders from the KHGT Muhammadiyah API, offline after a monthly sync | Kotlin, Jetpack Compose | [APK](https://github.com/GilangPambudi/sheesh/releases/latest) |
+| [StreakTok](https://github.com/GilangPambudi/streaktok) | Sends one message a day to chosen TikTok chats so streaks do not break | Kotlin, Jetpack Compose, WebView | [APK](https://github.com/GilangPambudi/streaktok/releases) |
+| [SERAPHIM](https://github.com/GilangPambudi/seraphim) | Search phone brands and models, with local caching | Next.js, React, Tailwind CSS | [seraphim.pambudi.dev](https://seraphim.pambudi.dev) |
+| [IMUD](https://github.com/GilangPambudi/imud) | Find Instagram accounts that don't follow you back | Next.js, React, TypeScript | [imud.pambudi.dev](https://imud.pambudi.dev) |
+
+---
+
+### Tech Stack
+
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,php,go,kotlin,nextjs,react,laravel,tailwind,mysql&perline=10)](https://skillicons.dev)
+
+### Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,cloudflare,vercel,vscode,figma,postman&perline=10)](https://skillicons.dev)
+
+### AI Tools
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmZmZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=for-the-badge) ![Orca](https://img.shields.io/badge/Orca-0E7490?style=for-the-badge) ![Hermes Agent](https://img.shields.io/badge/Hermes%20Agent-7C3AED?style=for-the-badge) ![OpenRouter](https://img.shields.io/badge/OpenRouter-475569?style=for-the-badge&logo=openrouter&logoColor=white) ![DeepSeek](https://img.shields.io/badge/DeepSeek-5786FE?style=for-the-badge&logo=deepseek&logoColor=white) ![9Router](https://img.shields.io/badge/9Router-334155?style=for-the-badge) ![Command Code](https://img.shields.io/badge/Command%20Code-0F172A?style=for-the-badge)
+
+---
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=GilangPambudi.GilangPambudi" alt="visitors" />
+</div>
