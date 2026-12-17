@@ -23,6 +23,7 @@ Software engineer from Malang, Indonesia. I build ERP, logistics and event syste
 
 | Project | Description | Stack | Live |
 | --- | --- | --- | --- |
+| [Voise](https://github.com/GilangPambudi/voise) | Removes fan hum, room noise and keyboard clicks from the mic in real time and sends the clean voice to a virtual mic, with a soundboard and voice changer | Rust, egui, PipeWire | [Windows installer](https://github.com/GilangPambudi/voise/releases/latest) |
 | [Protol](https://github.com/GilangPambudi/protol) | Turns an Android phone into an HTTP proxy for a Tailscale tailnet, using tsnet so it needs no VPN permission | Go, Kotlin, Jetpack Compose | [APK](https://github.com/GilangPambudi/protol/releases) |
 | [Klip-Klop](https://github.com/GilangPambudi/klip-klop) | Trims YouTube, TikTok and Instagram videos into a clip or an audio file with yt-dlp and ffmpeg | Next.js, TypeScript, Drizzle ORM, MariaDB | [klip.pambudi.dev](https://klip.pambudi.dev) |
 | [Sheesh](https://github.com/GilangPambudi/sheesh) | Prayer-time widgets and reminders from the KHGT Muhammadiyah API, offline after a monthly sync | Kotlin, Jetpack Compose | [APK](https://github.com/GilangPambudi/sheesh/releases/latest) |
@@ -34,7 +35,7 @@ Software engineer from Malang, Indonesia. I build ERP, logistics and event syste
 
 ### Tech Stack
 
-[![Tech Stack](https://skillicons.dev/icons?i=ts,js,php,go,kotlin,nextjs,react,laravel,tailwind,mysql&perline=10)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,php,go,kotlin,rust,nextjs,react,laravel,tailwind,mysql&perline=11)](https://skillicons.dev)
 
 ### Tools
 
